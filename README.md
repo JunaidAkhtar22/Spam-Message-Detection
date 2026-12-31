@@ -1,6 +1,6 @@
 SpamGuard – Spam Message Detection System:
 
-Machine Learning Based SMS Classification Application
+Machine Learning Based SMS Classification Application:
 
 1. Project Overview:
 
@@ -152,3 +152,7 @@ https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 Project: SpamGuard – Spam Message Detection System
 
 Developed Using: Python, Scikit-learn and Streamlit
+
+## Application Screenshot
+
+![SpamGuard Application](spamguard_demo.png)
